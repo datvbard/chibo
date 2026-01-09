@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -13,9 +14,11 @@ export default function Home() {
           <p className="text-center text-muted-foreground">
             Chào mừng đến với hệ thống quản lý chi bộ Đảng. Vui lòng đăng nhập để tiếp tục.
           </p>
-          <Button className="w-full">Đăng nhập</Button>
-          <Button variant="outline" className="w-full">
-            Liên hệ hỗ trợ
+          <Button asChild className="w-full">
+            <Link href="/login">Đăng nhập</Link>
+          </Button>
+          <Button variant="outline" asChild className="w-full">
+            <Link href="/register">Đăng ký tài khoản</Link>
           </Button>
         </CardContent>
       </Card>
